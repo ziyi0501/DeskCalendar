@@ -28,7 +28,7 @@ python src/desk_calendar.py --writetest    # 实测云端是否接受写入（�
 pyinstaller --noconfirm --distpath ./dist --workpath ./work build/DeskCalendar-onefile.spec
 ```
 
-产物：`dist/DeskCalendar.exe`，改名为 `桌面日程-v1.0-win64.exe` 即可分发。
+产物：`dist/DeskCalendar.exe`，改名为 `DeskCalendar-v1.0-win64.exe` 即可分发（GitHub Release 附件名会自动剥掉中文，故用英文名）。
 
 `build/DeskCalendar-onefile.spec` 里：
 - 用 `collect_all` 收齐 `caldav`、`icalendar`、`lxml`、`PIL` 等子模块（漏 `caldav.davclient` 会导致云端连接失败，这是踩过的坑）；

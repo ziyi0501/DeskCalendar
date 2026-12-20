@@ -2,7 +2,7 @@
 
 ## v1.0.0 — 2026-12-20（首次公开发布）
 
-开源首发版本，对应单文件 exe `桌面日程-v1.0-win64.exe`。
+开源首发版本，对应单文件 exe `DeskCalendar-v1.0-win64.exe`（GitHub Release 附件名）。
 
 **核心链路**
 - 云端 CalDAV（RFC 4791）+ 本地 `.ics`（RFC 5545）双数据源，写前 `.ics` 备份、删除二次确认

@@ -86,7 +86,9 @@ flowchart LR
 
 **1. 下载并双击**
 
-去 [Releases](../../releases) 下载 `桌面日程-v1.0-win64.exe`，双击即用。没有安装向导、不解压、不写注册表。
+去 [Releases](../../releases) 下载 `DeskCalendar-v1.0-win64.exe`，双击即用。没有安装向导、不解压、不写注册表。
+
+> 发布附件用英文文件名，是因为 GitHub Release 会自动剥掉附件名里的中文；下载后重命名成任何你喜欢的名字都不影响运行。
 
 > ⚠️ PyInstaller 打包的单文件 exe 可能被 Windows Defender / 第三方杀软误报。这是打包方式的常见误判，添加信任即可；不放心的可自行从源码打包（见下方「从源码运行」）。
 

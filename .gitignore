@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller
+dist/
+work/
+*.spec.bak
+
+# 本机运行数据（绝不入库）
+config.json
+cache.json
+日程.ics
+backups/
+selftest_result.json
+preview.png
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
